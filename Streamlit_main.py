@@ -6,7 +6,7 @@ from dotenv import load_dotenv
 
 
 # Store anything secrets in st.secrets()
-api_key = st.secrets("OPEN_API_KEY")
+api_key = st.secrets["OPEN_API_KEY"]
 client = OpenAI(api_key=api_key)
 
 # Page config
