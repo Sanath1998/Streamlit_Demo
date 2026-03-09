@@ -52,7 +52,7 @@ body {
 
 # Title
 st.title("🤖 AI Chatbot")
-st.caption("A simple but stylish GPT chatbot")
+st.caption("A simple and robust GPT chatbot")
 
 # Sidebar
 with st.sidebar:
